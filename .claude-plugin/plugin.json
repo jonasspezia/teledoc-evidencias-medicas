@@ -1,8 +1,8 @@
 {
   "name": "teledoc-evidencias-medicas",
   "displayName": "Evidências Médicas Teledoc",
-  "version": "1.0.0",
-  "description": "Diretrizes médicas do mundo todo, estudos do PubMed, protocolos do SUS e códigos CID-10, com resposta em português e a fonte de cada afirmação. Confere referências e formata em ABNT ou Vancouver.",
+  "version": "1.0.1",
+  "description": "Diretrizes médicas do mundo todo, PubMed, SUS e CID-10: resposta em português, com a fonte. Para consultório, plantão, aula e TCC. Confere referências em ABNT e Vancouver.",
   "author": {
     "name": "Teledoc",
     "url": "https://teledocserver.com"
@@ -32,7 +32,15 @@
     "abnt",
     "vancouver",
     "citations",
-    "português"
+    "português",
+    "protocolo clínico",
+    "diretrizes terapêuticas",
+    "revisão integrativa",
+    "sepse",
+    "hipertensão"
   ],
-  "privacyPolicyUrl": "https://teledocserver.com/privacidade"
+  "privacyPolicyUrl": "https://teledocserver.com/privacidade",
+  "documentationUrl": "https://teledocserver.com/doctorai/mcp",
+  "supportUrl": "https://teledocserver.com/contato?perfil=pessoal&assunto=doctorai",
+  "termsOfServiceUrl": "https://teledocserver.com/termos"
 }

@@ -8,7 +8,7 @@
     {
       "name": "teledoc-evidencias-medicas",
       "source": "./",
-      "description": "Diretrizes médicas do mundo todo, estudos do PubMed, protocolos do SUS e códigos CID-10, com resposta em português e a fonte de cada afirmação. Confere referências e formata em ABNT ou Vancouver."
+      "description": "Diretrizes médicas do mundo todo, PubMed, SUS e CID-10: resposta em português, com a fonte. Para consultório, plantão, aula e TCC. Confere referências em ABNT e Vancouver."
     }
   ],
   "description": "Medicina baseada em evidências em português, com a fonte de cada afirmação."
