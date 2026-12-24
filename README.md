@@ -2,8 +2,6 @@
 
 Pergunte em português e receba a resposta com a fonte, mesmo quando o estudo está em inglês. Reúne diretrizes de sociedades médicas do mundo todo, o PubMed, a SciELO, os protocolos do SUS, a CID-10 e a conferência de referências. Para médicos, outros profissionais, residentes, pesquisadores e estudantes da saúde.
 
-![Livro aberto com marcador e traçado de pulso](assets/logo.png)
-
 ## O que você pode pedir
 
 - «O que as diretrizes atuais recomendam como meta de pressão arterial? Compare a americana, a europeia e a brasileira.»
