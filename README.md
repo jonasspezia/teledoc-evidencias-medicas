@@ -30,11 +30,11 @@ O passo a passo para cada aplicativo está na [página do conector](https://tele
 
 ## Dados
 
-O pacote contém apenas instruções em texto. Quando é usado, envia ao servidor da Teledoc somente o texto da busca ou as referências que o assistente mandar conferir. O servidor consulta o PubMed (National Library of Medicine), a Crossref e cópias dos documentos públicos do Ministério da Saúde e da tabela do DATASUS. Para achar o trecho do SUS, o texto da pergunta passa por um provedor de IA contratado pela Teledoc, sem retenção. O servidor não vê a conversa e não guarda as buscas em banco. O acesso fica no registro do servidor, por segurança. Não inclua dado que identifique paciente. [Política de privacidade](https://teledocserver.com/privacidade).
+O pacote contém apenas instruções em texto. Quando é usado, envia ao servidor da Teledoc somente o texto da busca ou as referências que o assistente mandar conferir. O servidor consulta o PubMed (National Library of Medicine), a Crossref e cópias dos documentos públicos do Ministério da Saúde e da tabela do DATASUS. Para achar o trecho do SUS, o texto da pergunta passa por um provedor de IA fora do Brasil, contratado pela Teledoc, que declara não guardá-lo de rotina. O servidor não vê a conversa e não guarda as buscas em banco. O servidor registra os acessos recusados ou com erro por até 14 dias, por segurança. Não inclua dado que identifique paciente. [Política de privacidade](https://teledocserver.com/privacidade).
 
 ## Limites
 
-As respostas podem conter erro e precisam ser conferidas na fonte. O pacote não diagnostica, não prescreve e não calcula dose. De artigos e diretrizes, lê o resumo, não o texto completo. A Teledoc não tem vínculo com o Ministério da Saúde, a National Library of Medicine ou a SciELO, nem endosso deles.
+As respostas são redigidas por inteligência artificial, podem conter erro e precisam ser conferidas na fonte por um profissional. O pacote não diagnostica, não prescreve e não calcula dose. De artigos e diretrizes, lê o resumo, não o texto completo. A Teledoc não tem vínculo com o Ministério da Saúde, a National Library of Medicine ou a SciELO, nem endosso deles.
 
 ## In English
 
