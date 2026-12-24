@@ -23,7 +23,7 @@ Antes de começar, consulte o tema: `search` com `source: "sus"` quando houver d
 ## Cartões
 
 - Um fato por cartão, com pergunta curta e resposta de até duas linhas, e a fonte no verso.
-- Entregue em tabela com as colunas Pergunta, Resposta e Fonte. Para gerar o arquivo do Anki, a pessoa pode colar a tabela em https://teledocserver.com/doctorai/cartoes-para-anki.
+- Entregue em tabela com as colunas Pergunta, Resposta e Fonte. Para gerar o arquivo do Anki, a pessoa pode colar a tabela na [página de cartões para Anki](https://teledocserver.com/doctorai/cartoes-para-anki).
 
 ## Cuidados
 

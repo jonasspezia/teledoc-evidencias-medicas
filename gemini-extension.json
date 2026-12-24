@@ -1,6 +1,6 @@
 {
   "name": "teledoc-evidencias-medicas",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Diretrizes médicas do mundo todo, PubMed, SUS e CID-10: resposta em português, com a fonte. Para consultório, plantão, aula e TCC. Confere referências em ABNT e Vancouver.",
   "mcpServers": {
     "evidencias-medicas": {

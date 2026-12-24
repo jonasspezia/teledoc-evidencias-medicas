@@ -22,28 +22,15 @@ Pergunte em português e receba a resposta com a fonte, mesmo quando o estudo es
 | `conferir-referencias` | Saber se a referência existe, se o DOI é o certo e se o artigo foi retratado |
 | `estudar-com-fontes` | Casos fictícios, questões comentadas e cartões de revisão |
 
-O pacote liga o assistente ao servidor `https://teledocserver.com/mcp`, com quatro ferramentas só de leitura: `search`, `fetch`, `lookup_codes` e `verify_references`. Não pede conta nem chave.
+O pacote liga o assistente ao servidor da Teledoc, com quatro ferramentas só de leitura: `search`, `fetch`, `lookup_codes` e `verify_references`. Não pede cadastro.
 
-## Instalar
+## Como usar
 
-No Claude Code:
-
-```bash
-claude plugin marketplace add jonasspezia/teledoc-evidencias-medicas
-claude plugin install teledoc-evidencias-medicas@teledoc
-```
-
-No Gemini CLI:
-
-```bash
-gemini extensions install https://github.com/jonasspezia/teledoc-evidencias-medicas
-```
-
-Outros aplicativos: [como conectar](https://teledocserver.com/doctorai/mcp).
+O passo a passo para cada aplicativo está na [página do conector](https://teledocserver.com/doctorai/mcp).
 
 ## Dados
 
-O pacote não executa programa no seu computador. Ele envia ao servidor da Teledoc só o texto da busca ou as referências que o assistente mandar conferir. O servidor consulta o PubMed (National Library of Medicine), a Crossref e cópias dos documentos públicos do Ministério da Saúde e da tabela do DATASUS. Para achar o trecho do SUS, o texto da pergunta passa por um provedor de IA contratado pela Teledoc, sem retenção. O servidor não vê a conversa e não guarda as buscas em banco. O acesso fica no registro do servidor, por segurança. Não inclua dado que identifique paciente. [Política de privacidade](https://teledocserver.com/privacidade).
+O pacote contém apenas instruções em texto. Quando é usado, envia ao servidor da Teledoc somente o texto da busca ou as referências que o assistente mandar conferir. O servidor consulta o PubMed (National Library of Medicine), a Crossref e cópias dos documentos públicos do Ministério da Saúde e da tabela do DATASUS. Para achar o trecho do SUS, o texto da pergunta passa por um provedor de IA contratado pela Teledoc, sem retenção. O servidor não vê a conversa e não guarda as buscas em banco. O acesso fica no registro do servidor, por segurança. Não inclua dado que identifique paciente. [Política de privacidade](https://teledocserver.com/privacidade).
 
 ## Limites
 
