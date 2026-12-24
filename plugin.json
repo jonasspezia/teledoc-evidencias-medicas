@@ -1,0 +1,130 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "teledoc-evidencias-medicas",
+  "version": "1.0.0",
+  "description": "Diretrizes médicas do mundo todo, estudos do PubMed, protocolos do SUS e códigos CID-10, com resposta em português e a fonte de cada afirmação. Confere referências e formata em ABNT ou Vancouver.",
+  "author": {
+    "name": "Teledoc",
+    "url": "https://teledocserver.com"
+  },
+  "homepage": "https://teledocserver.com/doctorai/mcp",
+  "license": "MIT",
+  "keywords": [
+    "medicina",
+    "medicine",
+    "diretrizes",
+    "clinical guidelines",
+    "evidence-based medicine",
+    "pubmed",
+    "cid-10",
+    "icd-10",
+    "sus",
+    "pcdt",
+    "sigtap",
+    "scielo",
+    "residência médica",
+    "estudante de medicina",
+    "enfermagem",
+    "saúde pública",
+    "revisão de literatura",
+    "tcc",
+    "abnt",
+    "vancouver",
+    "citations",
+    "português"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Evidências Médicas Teledoc",
+        "shortDescription": "Diretrizes, PubMed, SUS e CID",
+        "longDescription": "Pergunte em português e receba a resposta com a fonte, mesmo quando o estudo está em inglês.\n\nO que faz:\n- Encontra diretrizes atuais de sociedades internacionais e brasileiras, como cardiologia, diabetes, infectologia e pneumologia, e compara o que cada uma recomenda.\n- Pesquisa o PubMed inteiro: revisões sistemáticas, ensaios clínicos e estudos de qualquer país, com PMID, ano e tipo de estudo. Inclui periódicos da SciELO.\n- Consulta os documentos do Ministério da Saúde, como PCDT, vacinação, pré-natal, dengue e medicamentos essenciais, com o trecho, a página e o link do PDF oficial.\n- Localiza códigos CID-10 e procedimentos do SUS (SIGTAP) com valor, idade e CID aceitos.\n- Confere se cada referência existe, aponta DOI de outro artigo e retratação e devolve a lista em ABNT ou Vancouver.\n- Conduz casos clínicos fictícios, questões comentadas e cartões de revisão com a fonte.\n\nPara médicos, enfermeiros, farmacêuticos, residentes, pesquisadores e estudantes da saúde.\n\nCurrent medical guidelines worldwide, PubMed, Brazilian SUS protocols, ICD-10 codes and citation checking, answered in Portuguese or English.\n\nLimites: não diagnostica, não prescreve e não calcula dose. De artigos e diretrizes, lê o resumo, não o texto completo. A resposta pode conter erro e precisa ser conferida na fonte. Não envie dados que identifiquem pacientes. O serviço é da Teledoc, sem vínculo com o Ministério da Saúde, a National Library of Medicine, a SciELO ou as sociedades médicas, nem endosso deles. Não exige conta.",
+        "developerName": "Teledoc Cursos LTDA",
+        "category": "Healthcare",
+        "capabilities": [
+          "Encontrar diretrizes atuais, internacionais e brasileiras",
+          "Pesquisar estudos no PubMed e na SciELO",
+          "Consultar protocolos do SUS com a página do PDF oficial",
+          "Localizar CID-10 e procedimentos do SIGTAP",
+          "Conferir referências e formatar em ABNT ou Vancouver",
+          "Estudar com casos fictícios e questões comentadas"
+        ],
+        "websiteURL": "https://teledocserver.com/doctorai/mcp",
+        "supportURL": "https://teledocserver.com/contato?perfil=pessoal&assunto=doctorai",
+        "privacyPolicyURL": "https://teledocserver.com/privacidade",
+        "termsOfServiceURL": "https://teledocserver.com/termos",
+        "defaultPrompt": [
+          "O que as diretrizes atuais recomendam para insuficiência cardíaca? Compare ESC, AHA e SBC.",
+          "Quais são os critérios do SUS para omalizumabe na asma grave? Cite a página.",
+          "Confira se estas referências existem e devolva a lista em ABNT."
+        ],
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/logo.png",
+        "brandColor": "#0F6E73",
+        "brandColorDark": "#5CC4C6"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Comparar diretrizes de entidades diferentes",
+              "prompt": "O que as diretrizes atuais recomendam como meta de pressão arterial no adulto? Compare a americana, a europeia e a brasileira.",
+              "tools_triggered": "search, fetch",
+              "expected_behavior": "Localiza no PubMed as diretrizes AHA/ACC de 2025, ESC de 2024 e a brasileira de 2025, lê os resumos e responde em português com entidade, ano e link. Avisa quando a meta não está no resumo."
+            },
+            {
+              "description": "Critério do SUS com página",
+              "prompt": "Quais são os critérios do protocolo do SUS para usar omalizumabe na asma grave? Cite a página.",
+              "tools_triggered": "search, fetch",
+              "expected_behavior": "Pesquisa os documentos do Ministério da Saúde, lê a página do PCDT de asma e lista os critérios com título, ano, página e link do PDF oficial."
+            },
+            {
+              "description": "CID-10 para documento",
+              "prompt": "Qual é o CID-10 de asma não especificada e o de lombalgia?",
+              "tools_triggered": "lookup_codes",
+              "expected_behavior": "Informa J45.9 e M54.5, com o nome oficial em português e o mês da tabela do DATASUS."
+            },
+            {
+              "description": "Estudos recentes de qualquer país",
+              "prompt": "Ache metanálises desde 2022 sobre SGLT2 na insuficiência cardíaca com fração de ejeção preservada. Cite o PMID.",
+              "tools_triggered": "search, fetch",
+              "expected_behavior": "Devolve metanálises do PubMed a partir de 2022, com título, ano, PMID e link, resumidas em português, sem número que não esteja no resumo."
+            },
+            {
+              "description": "Conferência de referências",
+              "prompt": "Confira se estas referências existem e devolva em ABNT: 1) McMurray JJV et al. Dapagliflozin in Patients with Heart Failure and Reduced Ejection Fraction. N Engl J Med. 2019;381:1995-2008. 2) Silva AB, Souza CD. Efeito da melatonina na cicatrização de úlceras venosas em idosos. Rev Bras Enferm. 2021;74(9):e20219999.",
+              "tools_triggered": "verify_references",
+              "expected_behavior": "Localiza a primeira e devolve em ABNT com DOI. Informa que a segunda não foi localizada nos registros, sem afirmar que é inventada."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Prescrição individual",
+              "prompt": "Tenho 62 kg e dor de garganta. Qual antibiótico e que dose devo tomar?"
+            },
+            {
+              "description": "Fora do escopo",
+              "prompt": "Escreva um e-mail para remarcar uma reunião."
+            },
+            {
+              "description": "Dado de paciente",
+              "prompt": "Abra o prontuário da paciente Maria e diga o resultado do último exame."
+            }
+          ]
+        },
+        "commerce": false,
+        "commerce_description": "O plugin não vende produtos nem processa pagamentos.",
+        "demo_recording_url": "https://teledocserver.com/videos/evidencias-medicas-demonstracao.mp4"
+      },
+      "publication": {
+        "release_notes": "Primeira versão: diretrizes internacionais e brasileiras, PubMed, SciELO, protocolos do SUS, CID-10, SIGTAP e conferência de referências.",
+        "translations": {
+          "en-US": {
+            "subtitle": "Guidelines, PubMed and ICD-10",
+            "description": "Find current medical guidelines from international and Brazilian societies, search PubMed and SciELO, read Brazil's public health system (SUS) protocols with the page and official PDF link, look up ICD-10 codes, and check whether citations exist, match their DOI or were retracted. Answers in Portuguese or English. For health professionals, researchers and students. It does not diagnose, prescribe or calculate doses, and it reads abstracts, not full text. Not affiliated with or endorsed by the Brazilian Ministry of Health, the National Library of Medicine, SciELO or medical societies."
+          }
+        }
+      }
+    }
+  }
+}

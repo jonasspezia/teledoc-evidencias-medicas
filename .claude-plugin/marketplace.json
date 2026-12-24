@@ -1,0 +1,15 @@
+{
+  "name": "teledoc",
+  "owner": {
+    "name": "Teledoc",
+    "url": "https://teledocserver.com"
+  },
+  "plugins": [
+    {
+      "name": "teledoc-evidencias-medicas",
+      "source": "./",
+      "description": "Diretrizes médicas do mundo todo, estudos do PubMed, protocolos do SUS e códigos CID-10, com resposta em português e a fonte de cada afirmação. Confere referências e formata em ABNT ou Vancouver."
+    }
+  ],
+  "description": "Medicina baseada em evidências em português, com a fonte de cada afirmação."
+}

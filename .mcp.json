@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "evidencias-medicas": {
+      "type": "http",
+      "url": "https://teledocserver.com/mcp"
+    }
+  }
+}

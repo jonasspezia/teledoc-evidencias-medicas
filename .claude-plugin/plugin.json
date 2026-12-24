@@ -1,0 +1,38 @@
+{
+  "name": "teledoc-evidencias-medicas",
+  "displayName": "Evidências Médicas Teledoc",
+  "version": "1.0.0",
+  "description": "Diretrizes médicas do mundo todo, estudos do PubMed, protocolos do SUS e códigos CID-10, com resposta em português e a fonte de cada afirmação. Confere referências e formata em ABNT ou Vancouver.",
+  "author": {
+    "name": "Teledoc",
+    "url": "https://teledocserver.com"
+  },
+  "homepage": "https://teledocserver.com/doctorai/mcp",
+  "repository": "https://github.com/jonasspezia/teledoc-evidencias-medicas",
+  "license": "MIT",
+  "keywords": [
+    "medicina",
+    "medicine",
+    "diretrizes",
+    "clinical guidelines",
+    "evidence-based medicine",
+    "pubmed",
+    "cid-10",
+    "icd-10",
+    "sus",
+    "pcdt",
+    "sigtap",
+    "scielo",
+    "residência médica",
+    "estudante de medicina",
+    "enfermagem",
+    "saúde pública",
+    "revisão de literatura",
+    "tcc",
+    "abnt",
+    "vancouver",
+    "citations",
+    "português"
+  ],
+  "privacyPolicyUrl": "https://teledocserver.com/privacidade"
+}
